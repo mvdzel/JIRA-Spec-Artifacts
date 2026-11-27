@@ -139133,13 +139133,14 @@ defaultWorkgroup="ph">-->
    <specification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
                   key="OTHER-cmhaffr2"
                   name="HL7 Consumer Mobile Health Application Functional Framework, Release 2 (OTHER)"
-                  ballotUrl="http://hl7.org/ehrs/uv/cmhaffr2/2.0.1-ballot"
+                  ballotUrl="http://hl7.org/ehrs/uv/cmhaffr2/2.0.0-ballot-202701"
                   ciUrl="https://build.fhir.org/ig/HL7/cmhaffr2-ig"
-                  defaultVersion="2.0.1-ballot"
+                  defaultVersion="2.0.0-ballot"
                   defaultWorkgroup="mh"
                   url="http://hl7.org/ehrs/uv/cmhaffr2">
       <version code="current" url="https://build.fhir.org/ig/HL7/cmhaffr2-ig"/>
-      <version code="2.0.1-ballot" url="http://hl7.org/ehrs/uv/cmhaffr2/2.0.1-ballot"/>
+      <version code="2.0.0-ballot"
+               url="http://hl7.org/ehrs/uv/cmhaffr2/2.0.0-ballot-202701"/>
       <artifactPageExtension value="-definitions"/>
       <artifactPageExtension value="-examples"/>
       <artifactPageExtension value="-mappings"/>
